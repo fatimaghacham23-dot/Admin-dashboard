@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">&#9638;</span>
+        <h1>Dashboard</h1>
+      </div>
+
+      <nav class="nav-section" aria-label="Primary">
+        <a href="#"><span aria-hidden="true">&#127968;</span>Home</a>
+        <a href="#"><span aria-hidden="true">&#128100;</span>Profile</a>
+        <a href="#"><span aria-hidden="true">&#128172;</span>Messages</a>
+        <a href="#"><span aria-hidden="true">&#128344;</span>History</a>
+        <a href="#"><span aria-hidden="true">&#9989;</span>Tasks</a>
+        <a href="#"><span aria-hidden="true">&#128101;</span>Communities</a>
+      </nav>
+
+      <nav class="nav-section secondary" aria-label="Secondary">
+        <a href="#"><span aria-hidden="true">&#9881;</span>Settings</a>
+        <a href="#"><span aria-hidden="true">&#10067;</span>Support</a>
+        <a href="#"><span aria-hidden="true">&#128274;</span>Privacy</a>
+      </nav>
+    </aside>
+
+    <header class="header">
+      <div class="header-top">
+        <label class="search" for="site-search">
+          <span aria-hidden="true">&#128269;</span>
+          <input id="site-search" type="search" placeholder="Search">
+        </label>
+
+        <div class="user-mini">
+          <button class="icon-button" type="button" aria-label="Notifications">&#128276;</button>
+          <span class="avatar avatar-small" aria-hidden="true">MO</span>
+          <strong>Morgan Oakley</strong>
+        </div>
+      </div>
+
+      <div class="header-bottom">
+        <div class="welcome">
+          <span class="avatar avatar-large" aria-hidden="true">MO</span>
+          <div>
+            <p>Hi there,</p>
+            <h2>Morgan Oakley (@morgan)</h2>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button">New</button>
+          <button type="button">Upload</button>
+          <button type="button">Share</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="projects-section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Your Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Super Cool Project</h3>
+            <p>A dashboard widget suite that tracks sales, product health, and customer sentiment in one place.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Less Cool Project</h3>
+            <p>A tidy internal tool for reviewing quarterly goals and collecting department notes before planning.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Impossible App</h3>
+            <p>A playful prototype that turns scattered feedback into ranked ideas for the product team.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Easy Peasy App</h3>
+            <p>A scheduling assistant with clean calendar views, reminders, and a fast project handoff flow.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Ad Blocker</h3>
+            <p>A browser companion that removes noisy distractions while preserving useful analytics dashboards.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Money Maker</h3>
+            <p>A finance reporting hub that combines invoices, recurring revenue, and forecast snapshots.</p>
+            <div class="card-actions" aria-label="Project actions">
+              <button type="button" aria-label="Favorite">&#9734;</button>
+              <button type="button" aria-label="Watch">&#128065;</button>
+              <button type="button" aria-label="Fork">&#128279;</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="right-rail">
+        <section class="panel" aria-labelledby="announcements-title">
+          <h2 id="announcements-title">Announcements</h2>
+          <div class="panel-card announcements">
+            <article>
+              <h3>Site Maintenance</h3>
+              <p>Brief downtime is planned for Friday night while the reporting database is upgraded.</p>
+            </article>
+            <article>
+              <h3>Community Share Day</h3>
+              <p>Teams can submit demos and lessons learned for next week's all-hands showcase.</p>
+            </article>
+            <article>
+              <h3>Updated Privacy Policy</h3>
+              <p>The account security page now includes clearer controls for data exports.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="trending-title">
+          <h2 id="trending-title">Trending</h2>
+          <div class="panel-card trending">
+            <a href="#">
+              <span class="avatar avatar-small avatar-green" aria-hidden="true">TG</span>
+              <span>
+                <strong>@tegan</strong>
+                World Peace Builder
+              </span>
+            </a>
+            <a href="#">
+              <span class="avatar avatar-small" aria-hidden="true">MO</span>
+              <span>
+                <strong>@morgan</strong>
+                Super Cool Project
+              </span>
+            </a>
+            <a href="#">
+              <span class="avatar avatar-small avatar-violet" aria-hidden="true">KN</span>
+              <span>
+                <strong>@kendall</strong>
+                Life Changing App
+              </span>
+            </a>
+            <a href="#">
+              <span class="avatar avatar-small avatar-coral" aria-hidden="true">AX</span>
+              <span>
+                <strong>@alex</strong>
+                No Traffic Maker
+              </span>
+            </a>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
